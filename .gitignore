@@ -1,0 +1,5 @@
+settings.env
+.venv/
+calls/
+__pycache__/
+.pytest_cache/

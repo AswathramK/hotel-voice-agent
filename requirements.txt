@@ -1,0 +1,7 @@
+sarvamai>=0.1.52
+fastapi
+uvicorn
+httpx
+python-multipart
+python-dotenv
+pytest

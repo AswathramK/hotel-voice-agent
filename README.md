@@ -5,7 +5,7 @@ A demo with made-up data. It runs in a browser page; it does not dial real phone
 
 ## Demo
 
-A 2-minute call in Tamil. Waiting time is trimmed.
+A 90-second call to show the working prototype.
 
 
 https://github.com/user-attachments/assets/403af543-77f3-49a4-9d16-b59c4123fa56
